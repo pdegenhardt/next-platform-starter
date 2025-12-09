@@ -4,9 +4,11 @@ import { Header } from '../components/header';
 
 export const metadata = {
     title: {
-        template: '%s | Netlify',
-        default: 'Netlify Starter'
-    }
+        template: '%s | StockPicker',
+        default: 'StockPicker - Weekly Stock Picks That Outperform'
+    },
+    description: 'Get weekly stock recommendations backed by deep research and proven analysis. Join thousands of investors who are beating the market.',
+    keywords: ['stock picks', 'investing', 'stock market', 'newsletter', 'stock recommendations', 'trading'],
 };
 
 export default function RootLayout({ children }) {
